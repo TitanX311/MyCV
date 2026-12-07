@@ -55,6 +55,7 @@
 \RequirePackage{graphicx}
 \usepackage[usenames,dvipsnames]{xcolor}
 \usepackage[scale=0.9]{geometry}
+\usepackage{simpleicons}
 
 %tabularx environment
 \usepackage{tabularx}
@@ -122,127 +123,102 @@
     }
 
 
-
-%----------------------------------------------------------------------------------------
-%	BEGIN DOCUMENT
-%----------------------------------------------------------------------------------------
 \begin{document}
-
-% non-numbered pages
-\pagestyle{empty} 
+\pagestyle{empty}
+%----------------------------------------------------------------------------------------
+%	HEADER / CONTACT INFO
+%----------------------------------------------------------------------------------------
+\begin{center}
+    {\Huge \textbf{Abir Debnath}} \\[5pt]
+    \href{https://github.com/TitanX311}{\faGithub\ TitanX311} \ $|$ \ 
+    \href{https://www.linkedin.com/in/abir-debnath-953126282/}{\faLinkedin\ abirdebnath} \ $|$ \ 
+    \href{mailto:abirdebnath311@gmail.com}{\faEnvelope\ abirdebnath311@gmail.com} \ $|$ \ 
+    \href{https://leetcode.com/u/abirdebnath/}{\simpleicon{leetcode}\ LeetCode}
+    % \href{tel:+919436903699}{\faMobile*\ +91 9436903699}
+\end{center}
 
 %----------------------------------------------------------------------------------------
-%	TITLE
+%	SKILLS SUMMARY
 %----------------------------------------------------------------------------------------
-
-% \begin{tabularx}{\linewidth}{ @{}X X@{} }
-% \huge{Your Name}\vspace{2pt} & \hfill \emoji{incoming-envelope} email@email.com \\
-% \raisebox{-0.05\height}\faGithub\ username \ | \
-% \raisebox{-0.00\height}\faLinkedin\ username \ | \ \raisebox{-0.05\height}\faGlobe \ mysite.com  & \hfill \emoji{calling} number
-% \end{tabularx}
-
-\begin{tabularx}{\linewidth}{@{} C @{}}
-\Huge{Abir Debnath} \\[7.5pt]
-\href{https://github.com/TitanX311}{\raisebox{-0.05\height}\faGithub\ TitanX311} \ $|$ \ 
-\href{https://www.linkedin.com/in/abir-debnath-953126282/}{\raisebox{-0.05\height}\faLinkedin\ abirdebnath} \ $|$ \ 
-\href{abirdebnath311@gmail.com}{\raisebox{-0.05\height}\faEnvelope \ abirdebnath311@gmail.com} \ $|$ \ 
-\href{tel:+919436903699}{\raisebox{-0.05\height}\faMobile \ +91 9436903699} \\
-\end{tabularx}
-
-%----------------------------------------------------------------------------------------
-% EXPERIENCE SECTIONS
-%----------------------------------------------------------------------------------------
-
-%----------------------------------------------------------------------------------------
-%	SUMMARY SECTION (ATS OPTIMIZED)
-%----------------------------------------------------------------------------------------
-\section{Summary}
-\begin{minipage}[t]{\linewidth}
-    Undergraduate student at \textbf{NIT Agartala} specializing in \textbf{Mobile Application Development}. Proficient in building scalable cross-platform applications using \textbf{Flutter} and \textbf{Dart}, with experience in \textbf{Backend Integration} using \textbf{FastAPI} and \textbf{Firebase}. Proven track record of technical leadership through conducting workshops and developing collaborative community solutions in hackathons.
-\end{minipage}
-
-%Experience
-\section{Work Experience}
-
-\begin{jobshort}{Core Member — Anima, The Aero Club of NIT Agartala}{March 2025 - present}
-• Designed and built fixed-wing and singlerotor aircraft for technical competition at IIT Kharagpur.
-\end{jobshort}
-
-\begin{jobshort}{Application Development Member — DCC NIT Agartala}{October 2025 - Present}
-• Spearheaded Flutter development workshops for 50+ students; authored curriculum covering \textbf{MVVM architecture}, \textbf{REST APIs}, and \textbf{State Management}.
-\end{jobshort}
-  
-\section{Projects}
-
-% --- CampusAssist ---
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{CampusAssist (Hackathon) — Flutter, Riverpod, FastAPI} & \hfill \href{https://github.com/TitanX311/CampusAssist}{Link} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-• Engineered a community-driven platform for anonymous college discussions, implementing a \textbf{dual-view feed} to toggle between local campus news and national reports.
-• Developed a secure query-posting system using \textbf{FastAPI} and \textbf{Riverpod}, featuring an upvote-only engagement model to foster positive campus communication.
-} \\
-\end{tabularx}
-
-\vspace{4pt}
-
-% --- UBorrow ---
-\begin{tabularx}{\linewidth}{ @{}l r@{} }
-\textbf{UBorrow — Flutter, Riverpod, Firebase} & \hfill \href{https://github.com/TitanX311/UBorrow}{Link} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-• Built a peer-to-peer campus marketplace enabling students to lend and borrow items, reducing campus waste and personal expenses.
-• Architected a robust \textbf{request-approval workflow} with real-time push notifications via \textbf{Firebase Cloud Messaging} to facilitate seamless item exchange.
-} \\
-\end{tabularx}
-
-\vspace{4pt}
-
-% % --- Spotify Clone ---
-% \begin{tabularx}{\linewidth}{ @{}l r@{} }
-% \textbf{Spotify Clone — Flutter, FastAPI, PostgreSQL} & \hfill \href{https://github.com/TitanX311/spotify}{Link} \\[3.75pt]
-% \multicolumn{2}{@{}X@{}}{
-% • Developing a full-stack music streaming app using MVVM architecture for high-performance UI and state management.
-% • Building a robust backend for collaborative playlists, offline playback, and personalized recommendations.
-% } \\
-% \end{tabularx}
+\section{Skills Summary}
+\begin{itemize}[leftmargin=1.2em, itemsep=5pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+    \item \textbf{Languages:} C++, Python, Dart, C, SQL
+\item \textbf{Frameworks \& Libraries:} Flutter, FastAPI, PyQt6, Riverpod, OpenSSL, pybind11
+\item \textbf{Databases \& Cloud:} PostgreSQL, SQLite, Firebase
+\item \textbf{Developer Tools:} Git, GitHub, Linux/Ubuntu, CMake, GDB, Android Studio, VS Code
+\end{itemize}
 
 %----------------------------------------------------------------------------------------
 %	EDUCATION
 %----------------------------------------------------------------------------------------
 \section{Education}
-\begin{tabularx}{\linewidth}{@{}l X@{}}	
-2024 - present & Bachelor's Degree at \textbf{NIT Agartala} \hfill (CGPA: 8.6/10.0) \\
-2024 & JEE Mains (95.4 percentile) $|$ Class 12th CBSE (87.8\%) \hfill 2022: Class 10th (96.6\%) \\
-\end{tabularx}
+\begin{itemize}[leftmargin=1.2em, itemsep=5pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+    \item \textbf{National Institute of Technology Agartala} \hfill \textbf{Agartala, Tripura} \\
+    \textit{B.Tech - Computer Science and Engineering}: \textbf{CGPA: 8.77/10.0} \hfill August 2024 -- Present
+    % \textit{Relevant Courses:} Data Structures \& Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, Computer Networks
+    
+    % \item \textbf{Joint Entrance Examination (JEE) Mains 2024} \hfill \textbf{India} \\
+    % \textit{Score:} \textbf{95.4 Percentile} \hfill 2024
+    
+    \item \textbf{Central Board of Secondary Education (CBSE)} \hfill \textbf{Agartala, Tripura} \\
+    \textit{Intermediate}: \textbf{Percentage: 87.8\%} \hfill 2024
+    
+    \item \textbf{Central Board of Secondary Education (CBSE)} \hfill \textbf{Agartala, Tripura} \\
+    \textit{Matriculation}: \textbf{Percentage: 96.6\%} \hfill 2022
+\end{itemize}
 
 %----------------------------------------------------------------------------------------
-%	Volunteer / Leadership Experience
+%	EXPERIENCE & INITIATIVES
 %----------------------------------------------------------------------------------------
-\section{Volunteer / Leadership Experience}
-
-\begin{tabularx}{\linewidth}{ @{}l X@{} }
-\multicolumn{2}{@{}l}{\textbf{Leadership \& Volunteering}} \hfill \textbf{2025 – Present} \\[3.75pt]
-\multicolumn{2}{@{}X@{}}{
-    \begin{itemize}[leftmargin=*, nosep]
-        \item Collaborated on and contributed to core technology projects for the Anima Aero Club.
-        \item Mentored junior members in Flutter projects, guiding them through development and implementation.
+\section{Experience}
+\begin{itemize}[leftmargin=1.2em, itemsep=3pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+    \item \textbf{Blender Foundation} \hfill \textbf{Open Source Contributor}
+    \begin{itemize}[itemsep=1pt]
+        \item Resolved core C++ issues merged upstream: fixed reroute link highlighting (\href{https://projects.blender.org/blender/blender/pulls/159597}{PR \#159597}) and Geometry Nodes modifier duplication targeting (\href{https://projects.blender.org/blender/blender/pulls/162285}{PR \#162285}).
     \end{itemize}
-}
-\end{tabularx}
-
+    \item \textbf{Developers \& Coders Club (DCC)} \hfill \textbf{Vice President}
+    \begin{itemize}[itemsep=1pt]
+        \item Organized institute-wide hackathons and coding contests; mentored 50+ students on Flutter, Riverpod, and open-source Git workflows.
+    \end{itemize}
+\end{itemize}
 
 %----------------------------------------------------------------------------------------
-%	SKILLS
+%	PROJECTS
 %----------------------------------------------------------------------------------------
-\section{Skills}
+\section{Projects}
+\begin{itemize}[leftmargin=1.2em, itemsep=4pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+    \item \textbf{CampusAssist} — Campus Networking Platform \hfill \href{https://github.com/TitanX311/CampusAssist}{Link} \\
+    Cross-platform app for real-time peer discussion, resource sharing, and verified university feeds, with scalable backend and responsive client UI. \\
+    \textbf{Tech:} Flutter, Dart, FastAPI, Riverpod, REST APIs, SQLite/PostgreSQL
 
-\begin{tabularx}{\linewidth}{@{}l X@{}}
-    \textbf{Programming \& Frameworks} & \textbf{Flutter}, \textbf{Dart}, Git, JSON, REST APIs \\
-    \textbf{Development Tools} & \textbf{Android Studio}, VS Code, Firebase, GitHub, PostgreSQL \\
-    \textbf{Projects} & Redesigned \textbf{Spotify Clone} (Flutter/Dart) \\
-    % \textbf{Aeronautical} & Airplane Design, Construction, Piloting, Aerodynamics \\
-\end{tabularx}
+    \item \textbf{DCC Exam} — Secure Offline Examination System \hfill \href{https://github.com/Developers-and-Coders-Club/DCC-TestApplication}{Link} \\
+    Desktop test app with zero-network enforcement: C++ core parser, OS-level network isolation, and AES-256-GCM + PBKDF2 encrypted submission export, bridged to a PyQt6 UI via pybind11. \\
+    \textbf{Tech:} C++17, Python, PyQt6, pybind11, OpenSSL, CMake, yaml-cpp
+\end{itemize}
 
-\vfill
-\center{\footnotesize Last updated: \today}
+%----------------------------------------------------------------------------------------
+%	ACHIEVEMENTS
+%----------------------------------------------------------------------------------------
+\section{Achievements}
+\begin{itemize}[leftmargin=1.2em, itemsep=4pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+    \item \textbf{Secured 95.4 Percentile in JEE (Main) 2024:} \\
+    Ranked among the top 4.6\% of over 1.4 million registered candidates nationwide.
+
+    \item \textbf{Finalist in the Hackathon: NHAI Hackathon:} \\
+    Qualified for the finale with a custom YOLOv8m detector and a Streamlit UI showing annotated bounding boxes and confidence scores.
+
+    \item \textbf{Qualified Internal Round in Smart India Hackathon (PS \#26143):} \\
+    Developed an oil spill detection and vessel tracking pipeline using AIS data (\href{https://github.com/TitanX311/SIH-Oil-Spill-AIS}{GitHub}).
+\end{itemize}
+
+%----------------------------------------------------------------------------------------
+%	CERTIFICATIONS
+%----------------------------------------------------------------------------------------
+% \section{Certifications}
+% \begin{itemize}[leftmargin=1.2em, itemsep=5pt, parsep=0pt, topsep=0pt, partopsep=0pt]
+%     \item \textbf{Reinforcement Learning (12-Week Course)} -- NPTEL SWAYAM (IIT Madras)
+%     \item \textbf{Applied Linear Algebra in AI and ML} -- NPTEL SWAYAM
+%     \item \textbf{Complete Flutter \& Dart Development Guide}
+% \end{itemize}
 
 \end{document}
